@@ -1,13 +1,11 @@
 {
-    "name": "trello-mcp-server",
+    "name": "@iflow-mcp/v4lheru-trello-mcp-server",
     "version": "0.2.0",
-    "private": true,
     "description": "Trello MCP Server - A Model Context Protocol server for interacting with the Trello API (with secure credential storage)",
     "type": "module",
     "main": "build/index.js",
     "bin": {
-        "trello-mcp-server": "build/index.js",
-        "trello-setup-credentials": "build/setup-credentials.js"
+        "iflow-mcp-v4lheru-trello-mcp-server": "build/index.js"
     },
     "files": [
         "build",
